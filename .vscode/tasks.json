@@ -1,0 +1,14 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "msbuild",
+			"problemMatcher": [
+				"$msCompile"
+			],
+			"group": "build",
+			"label": "Build: NBodySharp.fsproj",
+			"detail": "Build the NBodySharp.fsproj project using dotnet build"
+		}
+	]
+}
